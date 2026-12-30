@@ -1,0 +1,17 @@
+{
+  "name": "Misty Hills",
+  "credit": "https://pxhere.com/en/photo/1217291 (CC0)",
+  "focusX": 0.5,
+  "focusY": 0.5,
+  "brightness": 0.55,
+  "saturation": 0.5,
+  "fadeColor": "#17120f",
+  "fadeStart": 0.45,
+  "fadeEnd": 0.98,
+  "fadeStrength": 1.0,
+  "textX": 0.12,
+  "textY": 0.16,
+  "textSize": 0.136,
+  "textColor": "#c8ccca",
+  "dots": []
+}

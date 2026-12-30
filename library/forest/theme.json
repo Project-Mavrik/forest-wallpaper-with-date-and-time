@@ -1,0 +1,17 @@
+{
+  "name": "Forest",
+  "credit": "https://www.pexels.com/photo/7581409/ (Pexels license)",
+  "focusX": 0.5,
+  "focusY": 0.4,
+  "brightness": 0.8,
+  "saturation": 0.82,
+  "fadeColor": "#0f1a17",
+  "fadeStart": 0.5,
+  "fadeEnd": 1.0,
+  "fadeStrength": 1.0,
+  "textX": 0.12,
+  "textY": 0.16,
+  "textSize": 0.136,
+  "textColor": "#c8ccca",
+  "dots": []
+}

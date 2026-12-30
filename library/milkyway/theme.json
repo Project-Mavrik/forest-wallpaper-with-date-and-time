@@ -1,0 +1,17 @@
+{
+  "name": "Milky Way",
+  "credit": "https://pxhere.com/en/photo/1438039 (CC0)",
+  "focusX": 0.6,
+  "focusY": 0.5,
+  "brightness": 0.9,
+  "saturation": 0.8,
+  "fadeColor": "#12121c",
+  "fadeStart": 0.4,
+  "fadeEnd": 0.95,
+  "fadeStrength": 1.0,
+  "textX": 0.12,
+  "textY": 0.16,
+  "textSize": 0.136,
+  "textColor": "#c8ccca",
+  "dots": []
+}
